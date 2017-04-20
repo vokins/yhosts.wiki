@@ -1,0 +1,5 @@
+按照授权时间先后顺序排列：
+
+[K9浏览器](http://m.coolapk.com/apk/com.k99k5.k9browser)
+
+[aviraxp](https://github.com/aviraxp) [AdBlocker重生版](https://github.com/AdBlocker-Reborn/AdBlocker_Reborn)
