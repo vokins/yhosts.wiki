@@ -7,7 +7,7 @@
 * https://github.com/liyangready/multiple-host
 * https://github.com/ladder1984/updateHosts
 
-####### 脚本：
+##### 脚本：
 * https://github.com/dupidog/hosts-updater
 * https://github.com/jimenbian/HostsChange
 * https://github.com/zwj0571/MacHosts
