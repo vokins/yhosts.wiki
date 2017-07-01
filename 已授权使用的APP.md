@@ -5,3 +5,5 @@
 [aviraxp](https://github.com/aviraxp) [AdBlocker重生版](https://github.com/AdBlocker-Reborn/AdBlocker_Reborn)
 
 [iTXTech Daedalus](https://github.com/iTXTech/Daedalus)
+
+[easyhosts](https://github.com/forkgood/easyhosts)
