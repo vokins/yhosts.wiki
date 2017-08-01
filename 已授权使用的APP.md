@@ -7,3 +7,5 @@
 [iTXTech Daedalus](https://github.com/iTXTech/Daedalus)
 
 [easyhosts](https://github.com/forkgood/easyhosts)
+
+[autohosts](http://www.liesauer.net/project/autohosts)
