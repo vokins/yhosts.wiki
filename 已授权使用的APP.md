@@ -11,3 +11,5 @@
 [autohosts](http://www.liesauer.net/project/autohosts)
 
 [via](http://viayoo.com/zh-cn/)
+
+[koolproxyR](https://github.com/user1121114685/koolproxyR)
